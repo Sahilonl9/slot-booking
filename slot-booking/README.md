@@ -4,7 +4,7 @@ A small repair-booking app for a fictional repair shop.
 
 ## What it does
 
-- A customer chooses Phone diagnosis (₹299) or Laptop diagnosis (₹499). Both take 30 minutes and are fixed diagnostic fees, not repair quotes. Nothing is paid online.
+- A cx chooses Phone diagnosis (₹299) or Laptop diagnosis (₹499). Both take 30 minutes and are fixed diagnostic fees, not repair quotes. Nothing is paid online.
 - The customer sees real appointment times in Asia/Kolkata before entering any details.
 - After booking, the customer gets a confirmation, a booking reference, a QR code and a PDF pass. A private link reopens the booking.
 - A booking can be cancelled with no fee. Cancelling frees the time for another customer.
