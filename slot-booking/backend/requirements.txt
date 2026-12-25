@@ -1,0 +1,11 @@
+# Pinned Python dependencies for the backend. Install with: pip install -r requirements.txt
+asgiref==3.14.0  # Django's helper library for async and thread support (Django dependency)
+charset-normalizer==3.5.3  # detects text encodings; reportlab uses it (dependency)
+Django==5.2.20  # the web framework (LTS line: security fixes until April 2028)
+django-cors-headers==4.9.0  # lets the Next.js dev server on port 3000 call the API on port 8000
+pillow==13.0.0  # image library that reportlab needs internally (dependency)
+PyMySQL==1.2.4  # pure-Python MySQL driver, so no C compiler is needed on Windows
+python-dotenv==1.2.4  # reads backend/.env so secrets stay out of the code
+reportlab==5.2.0  # draws the downloadable PDF boarding pass with a QR code
+sqlparse==0.6.1  # SQL formatting helper used by Django (dependency)
+tzdata==2026.6  # timezone database; Windows needs it for Asia/Kolkata

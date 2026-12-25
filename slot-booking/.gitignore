@@ -1,0 +1,28 @@
+# .gitignore does not allow comments after a pattern, so each comment sits on its own line above the pattern it describes.
+
+# Python virtual environment: every person creates their own with python -m venv venv
+backend/venv/
+# Python bytecode cache folders, recreated automatically
+__pycache__/
+# compiled Python files
+*.pyc
+# real secrets and database password: never commit this file (commit .env.example instead)
+backend/.env
+# local SQLite database, only created when DB_ENGINE=sqlite is used for quick tests
+backend/db.sqlite3
+
+# Node packages: recreated with npm install
+frontend/node_modules/
+# Next.js build cache, recreated by npm run dev or npm run build
+frontend/.next/
+# static site output, recreated by npm run build
+frontend/out/
+# local environment overrides that may hold private settings
+frontend/.env.local
+
+# editor settings folders
+.vscode/
+.idea/
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
