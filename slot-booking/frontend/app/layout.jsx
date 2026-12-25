@@ -1,4 +1,5 @@
 import "./globals.css";  // the one stylesheet for the whole app
+import "./motion.css";  // extra styles used only by the three animations
 
 export const metadata = {  // title and description shown in the browser tab and search results
   title: "Slot Booking",  // the product name
